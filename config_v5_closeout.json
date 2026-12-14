@@ -1,0 +1,76 @@
+{
+  "version": "v1.0.0",
+  "base_seed_v5": "DVT_V5_JRSI_20261211",
+  "optional_graph_extensions": {
+    "B1_near_severing": {
+      "n_leaves": 60,
+      "phi_grid": [
+        0.0,
+        1e-05,
+        0.0001,
+        0.1,
+        0.25,
+        0.5,
+        0.75,
+        0.9,
+        0.95,
+        0.97,
+        0.99,
+        0.995,
+        0.999,
+        0.9999,
+        1.0
+      ],
+      "bisection_quantiles": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "bisection_iters": 45,
+      "distal_zone_rule": "pre_specified_coordinate_projection_past_cut_disk_along_petiole_to_apex_axis",
+      "sinks_fixed": true,
+      "power_residual_tol_rel_K0": 1e-09
+    },
+    "B2_stratum_controlled_coffee": {
+      "n_coffee_recipients": 30,
+      "pre_specified_strata": [
+        "backbone",
+        "top_decile_nonbb",
+        "remaining90_nonbb"
+      ],
+      "interventions": [
+        "Baseline",
+        "Full_Donor_EdgeW_IsoVol",
+        "Full_Donor_LenW_IsoVol",
+        "Backbone_Only_EdgeW_NoReinvest",
+        "Backbone_Only_EdgeW_IsoVol",
+        "NonBackbone_Only_EdgeW_NoReinvest",
+        "NonBackbone_Only_EdgeW_IsoVol",
+        "TopDecile_Only_EdgeW_NoReinvest",
+        "TopDecile_Only_EdgeW_IsoVol",
+        "Remaining90_Only_EdgeW_NoReinvest",
+        "Remaining90_Only_EdgeW_IsoVol",
+        "Backbone_Only_LenW_NoReinvest",
+        "Backbone_Only_LenW_IsoVol",
+        "NonBackbone_Only_LenW_NoReinvest",
+        "NonBackbone_Only_LenW_IsoVol",
+        "TopDecile_Only_LenW_NoReinvest",
+        "TopDecile_Only_LenW_IsoVol",
+        "Remaining90_Only_LenW_NoReinvest",
+        "Remaining90_Only_LenW_IsoVol"
+      ],
+      "bootstrap_reps": 5000,
+      "pure_mediation_claimed": false
+    }
+  },
+  "areole_policy": {
+    "primary_706_definition": "legacy_whole_leaf_roi_component_cv",
+    "unified_sensitivity_definition": "D1_closed_ge12px_le15pct_ddof0",
+    "d1_cohort_counts": {
+      "D_2024": 25,
+      "E_2024": 29,
+      "E_2025": 36
+    },
+    "strict_no_train_test_definition_mixing": true
+  }
+}

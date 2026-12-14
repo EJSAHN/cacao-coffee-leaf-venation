@@ -1,0 +1,11 @@
+perturbation,n_cacao_mat,n_coffee_mat,cacao_Kret_median,coffee_Kret_median,cacao_minus_coffee_Kret_median_pp,cacao_minus_coffee_boot_ci_lo_pp,cacao_minus_coffee_boot_ci_hi_pp,stageD_minus_E_areole_cv_median
+ORIGINAL,12,6,0.6504,0.4592,19.117,-4.075,24.731,0.235
+blur_sigma_1.0px,12,6,0.6879,0.4499,23.802,-4.587,31.839,0.506
+display_grad_exp_pm25pct,12,6,0.6499,0.4672,18.268,-5.721,23.804,0.218
+exposure_0.60x,12,6,0.6499,0.4912,15.866,-8.911,22.453,0.898
+gamma_0.65,12,6,0.6456,0.4601,18.547,-5.159,24.873,0.297
+gamma_1.65,12,6,0.6509,0.4759,17.501,-6.498,23.689,1.014
+gauss_noise_sigma_8,12,6,0.6426,0.4492,19.331,-7.754,25.874,0.239
+jpeg_Q50,12,6,0.6534,0.4637,18.969,-3.125,24.245,0.334
+thresh_minus_15pct,12,6,0.6656,0.5149,15.069,-9.436,21.573,0.21
+thresh_plus_15pct,12,6,0.6344,0.4329,20.155,-6.497,27.233,0.319

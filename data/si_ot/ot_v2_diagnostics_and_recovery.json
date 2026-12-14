@@ -1,0 +1,27 @@
+{
+  "n_leaves": 30,
+  "n_primary_runs": 150,
+  "converged_frac": 0.82,
+  "max_budget_rel_err": 2.6341601187066085e-16,
+  "median_iters": 115.5,
+  "max_final_rel_delta": 0.0047610220370002685,
+  "synthetic_recovery_5pct_noise": {
+    "loopiness_only_MAE": 0.0667,
+    "loopiness_only_spearman": 0.92,
+    "combined_loop_Kret_MAE": 0.0877,
+    "combined_loop_Kret_spearman": 0.9011
+  },
+  "out_of_model_audit": {
+    "n_leaves_total": 30,
+    "loopiness_outside_count": 30,
+    "loopiness_outside_by_species": {
+      "Coffea_arabica": 15,
+      "Theobroma_cacao": 15
+    },
+    "K_ret_outside_count": 26,
+    "K_ret_outside_by_species": {
+      "Coffea_arabica": 14,
+      "Theobroma_cacao": 12
+    }
+  }
+}

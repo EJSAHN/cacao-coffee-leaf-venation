@@ -1,0 +1,7 @@
+subset,n_simulated_lesions,estimator,n_clusters,df,beta_cacao_pp,se_pp,ci95_lo_pp,ci95_hi_pp,p_value
+pre_hit_backbone_spared,10527,Pair_CR1_Primary_82pairs,82,81,0.7879,0.0661,0.6565,0.9193,1.6150743052851513e-19
+pre_hit_backbone_spared,10527,Pair_Bootstrap_5000reps,82,81,0.7879,0.0658,0.6564,0.9169,
+pre_hit_backbone_spared,10527,Leaf_CR1_Sensitivity_164leaves,164,163,0.7879,0.0748,0.6402,0.9356,4.068198253592938e-20
+post_hit_backbone_breached,10137,Pair_CR1_Primary_82pairs,82,81,15.897,0.7227,14.4591,17.335,6.587249195032124e-36
+post_hit_backbone_breached,10137,Pair_Bootstrap_5000reps,82,81,15.897,0.7186,14.4891,17.3023,
+post_hit_backbone_breached,10137,Leaf_CR1_Sensitivity_164leaves,164,163,15.897,0.7967,14.3239,17.4701,1.286313792094726e-45

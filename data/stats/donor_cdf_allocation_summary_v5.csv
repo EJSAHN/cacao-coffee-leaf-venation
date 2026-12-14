@@ -1,0 +1,13 @@
+species,model,stratum,n_leaves,paired_mean_vol_share_before,paired_mean_vol_share_after,paired_mean_vol_share_delta_pp,marginal_median_vol_share_before,marginal_median_vol_share_after,paired_median_vol_share_delta_pp,median_r_um_before,median_r_um_after,median_postcut_energy_before,median_postcut_energy_after
+Coffea_arabica,CF5a_DonorProfile_EdgeWeighted_IsoVol,backbone,30,0.33541,0.25302,-8.2385,0.33436,0.23494,-7.0405,474.0,437.02,0.02822,0.08353
+Coffea_arabica,CF5a_DonorProfile_EdgeWeighted_IsoVol,remaining90_nonbb,30,0.24419,0.32056,7.6375,0.24338,0.32052,8.981,54.77,61.47,0.52346,0.49038
+Coffea_arabica,CF5a_DonorProfile_EdgeWeighted_IsoVol,top_decile_nonbb,30,0.42041,0.42642,0.601,0.42364,0.43456,0.1045,155.54,172.56,0.43232,0.4263
+Coffea_arabica,CF5b_DonorProfile_LenWeighted_IsoVol,backbone,30,0.33541,0.24667,-8.874,0.33436,0.23727,-7.622,474.0,413.46,0.02822,0.0812
+Coffea_arabica,CF5b_DonorProfile_LenWeighted_IsoVol,remaining90_nonbb,30,0.24419,0.34225,9.8063,0.24338,0.33706,10.588,54.77,64.68,0.52346,0.48631
+Coffea_arabica,CF5b_DonorProfile_LenWeighted_IsoVol,top_decile_nonbb,30,0.42041,0.41108,-0.9323,0.42364,0.4143,-1.7695,155.54,174.13,0.43232,0.44478
+Theobroma_cacao,CF5a_DonorProfile_EdgeWeighted_IsoVol,backbone,30,0.25839,0.33834,7.9952,0.25936,0.33974,8.1225,373.8,421.99,0.2218,0.09934
+Theobroma_cacao,CF5a_DonorProfile_EdgeWeighted_IsoVol,remaining90_nonbb,30,0.34964,0.27225,-7.7389,0.34984,0.27554,-9.0085,49.61,43.43,0.31733,0.40404
+Theobroma_cacao,CF5a_DonorProfile_EdgeWeighted_IsoVol,top_decile_nonbb,30,0.39197,0.38941,-0.2562,0.38758,0.38424,-0.566,135.93,122.12,0.43907,0.4746
+Theobroma_cacao,CF5b_DonorProfile_LenWeighted_IsoVol,backbone,30,0.25839,0.34614,8.7752,0.25936,0.34718,8.713,373.8,422.22,0.2218,0.09464
+Theobroma_cacao,CF5b_DonorProfile_LenWeighted_IsoVol,remaining90_nonbb,30,0.34964,0.25015,-9.9483,0.34984,0.24438,-10.612,49.61,41.42,0.31733,0.43744
+Theobroma_cacao,CF5b_DonorProfile_LenWeighted_IsoVol,top_decile_nonbb,30,0.39197,0.4037,1.1731,0.38758,0.39845,1.81,135.93,121.94,0.43907,0.44269

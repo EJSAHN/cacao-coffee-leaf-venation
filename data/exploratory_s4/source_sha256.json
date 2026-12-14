@@ -1,0 +1,10 @@
+{
+  "hydraulics/matched_pairs_5pct_v4.csv": "3d5463434b94807cdca6f9003122c16f08f64d84e3a26759c64b19586974f447",
+  "hydraulics/damage_42cond_matched_v4.csv": "38252688d8e5cd70b0348972ed388e897b2407ffbeb008737e8cc9112786a520",
+  "hydraulics/damage_multicenter_raw_v4.csv": "6a97fc174ff5932cb3de6472a69bfbbbcbaec31f864460babca7ae188de5eed8",
+  "counterfactuals/near_severing_phi_half_cv_oof_v5.csv": "0bdbf9e6af016f06dbabfd31c47edb64bdafadbfd0cea1b849208fc08c7fc9d5",
+  "counterfactuals/near_severing_attenuation_60leaves_v5.csv": "6dfb1b6a2a8c92306806c76a7c891ece1591f45485a250fe54f67ae60a5159a2",
+  "observability/perturbation_36leaves_canonical_all_v4.csv": "c39616d691abc08ce650ece26e2e1d8784784d4934b75d181a49fdacf7570147",
+  "stats/master_706leaves_v5.csv": "6327dae68289ce6f65a88cb443119c9b3f4df046d6291f781c8e58b61aff88dd",
+  "counterfactuals/counterfactual_60leaves_all_models_v4.csv": "34090446b7b4b1723d50e3f55b110dabcb86f6e5e87f7da86bfd27bbbedc3161"
+}

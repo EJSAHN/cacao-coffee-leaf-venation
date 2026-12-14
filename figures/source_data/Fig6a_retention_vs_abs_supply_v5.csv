@@ -1,0 +1,17 @@
+species,model,K_ret,K_damaged_rel
+Theobroma_cacao,CF0_Real,0.66599159198911,1.0
+Theobroma_cacao,CF1_FlatCaliber_IsoVol,1.0,0.1151
+Theobroma_cacao,CF2a_PermNonMidrib_Unrestricted_IsoVol,0.479,0.3193
+Theobroma_cacao,CF2b_PermNonMidrib_LengthStrat_IsoVol,0.4799,0.3183
+Theobroma_cacao,CF3a_LowCondLoopCut30_NoReinvest,0.6643,0.9911
+Theobroma_cacao,CF4a_MaxCondMST_NoReinvest,0.6095,0.8012
+Theobroma_cacao,CF4c_RandWeightKruskal_NoReinvest,1.0,0.0204
+Theobroma_cacao,CF5a_DonorProfile_EdgeWeighted_IsoVol,0.5959,0.9411
+Coffea_arabica,CF0_Real,0.4562611971350158,1.0
+Coffea_arabica,CF1_FlatCaliber_IsoVol,0.9999,0.195
+Coffea_arabica,CF2a_PermNonMidrib_Unrestricted_IsoVol,0.374,0.3105
+Coffea_arabica,CF2b_PermNonMidrib_LengthStrat_IsoVol,0.3802,0.3065
+Coffea_arabica,CF3a_LowCondLoopCut30_NoReinvest,0.4554,0.9804
+Coffea_arabica,CF4a_MaxCondMST_NoReinvest,0.4523,0.7704
+Coffea_arabica,CF4c_RandWeightKruskal_NoReinvest,1.0,0.0471
+Coffea_arabica,CF5a_DonorProfile_EdgeWeighted_IsoVol,0.5276,1.163

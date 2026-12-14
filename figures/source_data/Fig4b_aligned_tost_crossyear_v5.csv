@@ -1,0 +1,6 @@
+metric,estimand,equiv_bound_delta,bound_meaning,beta_2025_minus_2024,hc3_se,ci90_lo,ci90_hi,p_diff_twosided,p_tost,equiv_supported_alpha005
+midrib33_K_ret_eta050,area_adjusted_hc3,0.05,fraction (+-5 pp),0.01164,0.01573,-0.01447,0.03775,0.4609039745417115,0.0082289788572078,True
+dv_total_mm_per_mm2,area_adjusted_hc3,0.25,mm/mm^2 (+-0.25),0.02163,0.13597,-0.2041,0.24736,0.8739254900226321,0.0480723858337746,True
+loop_density_per_cm2,area_adjusted_hc3,20.0,loops/cm^2 (+-20),16.74843,23.42021,-22.13101,55.62787,0.4761803534191214,0.4449280276149177,False
+log10_K_spec,area_adjusted_hc3,0.15,log10 units (~+-41% factor),0.02404,0.06853,-0.08972,0.1378,0.7264700424451385,0.0344982730306355,True
+areole_cv,area_adjusted_hc3,0.15,legacy CV units (+-0.15),0.57631,0.11177,0.39076,0.76186,1.2584264441569015e-06,0.9998822359337785,False

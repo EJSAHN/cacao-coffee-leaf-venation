@@ -1,0 +1,127 @@
+{
+  "n_matched_pairs_5pct": 82,
+  "n_leaves": 164,
+  "n_centers_total": 2952,
+  "n_total_simulated_lesions": 20664,
+  "no_hit_n": 10527,
+  "no_hit_Kret_le_090_count": 472,
+  "no_hit_Kret_le_090_pct": 4.48,
+  "no_hit_cacao_median_Kret": 0.9899,
+  "no_hit_coffee_median_Kret": 0.981,
+  "hit_n": 10137,
+  "hit_cacao_median_Kret": 0.7196,
+  "hit_coffee_median_Kret": 0.4802,
+  "pre_hit_pair_cr1_beta_pp": 0.788,
+  "pre_hit_pair_cr1_p": 1.6150743052851513e-19,
+  "post_hit_pair_cr1_beta_pp": 15.897,
+  "post_hit_pair_cr1_ci95_pp": [
+    14.459,
+    17.335
+  ],
+  "post_hit_pair_cr1_p": 6.587249195032124e-36,
+  "post_hit_pair_cr1_df": 81,
+  "post_hit_pair_boot5000_ci95_pp": [
+    14.489,
+    17.302
+  ],
+  "hit_prob_by_scale_5pct_pairs": [
+    {
+      "nominal_area_frac": 0.005,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.1463,
+      "coffee_mean_hit_prob": 0.0603,
+      "paired_diff_hit_prob_mean": 0.086,
+      "p_wilcoxon_hit_prob": 4.064438400426025e-11,
+      "cacao_mean_Kret": 0.9537,
+      "coffee_mean_Kret": 0.9592,
+      "paired_diff_mean_Kret_pp": -0.551,
+      "p_wilcoxon_mean_Kret": 0.1524881114460926
+    },
+    {
+      "nominal_area_frac": 0.01,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.3083,
+      "coffee_mean_hit_prob": 0.2093,
+      "paired_diff_hit_prob_mean": 0.0989,
+      "p_wilcoxon_hit_prob": 1.686902910011463e-13,
+      "cacao_mean_Kret": 0.9171,
+      "coffee_mean_Kret": 0.9038,
+      "paired_diff_mean_Kret_pp": 1.329,
+      "p_wilcoxon_mean_Kret": 0.00011879848405876781
+    },
+    {
+      "nominal_area_frac": 0.02,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.3394,
+      "coffee_mean_hit_prob": 0.3198,
+      "paired_diff_hit_prob_mean": 0.0196,
+      "p_wilcoxon_hit_prob": 6.950869152139693e-05,
+      "cacao_mean_Kret": 0.9007,
+      "coffee_mean_Kret": 0.8551,
+      "paired_diff_mean_Kret_pp": 4.559,
+      "p_wilcoxon_mean_Kret": 1.4709439064296247e-13
+    },
+    {
+      "nominal_area_frac": 0.05,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.4539,
+      "coffee_mean_hit_prob": 0.3665,
+      "paired_diff_hit_prob_mean": 0.0874,
+      "p_wilcoxon_hit_prob": 6.131548509015204e-12,
+      "cacao_mean_Kret": 0.8444,
+      "coffee_mean_Kret": 0.8024,
+      "paired_diff_mean_Kret_pp": 4.202,
+      "p_wilcoxon_mean_Kret": 1.6963329995147712e-10
+    },
+    {
+      "nominal_area_frac": 0.1,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.6511,
+      "coffee_mean_hit_prob": 0.5081,
+      "paired_diff_hit_prob_mean": 0.143,
+      "p_wilcoxon_hit_prob": 2.0042784834777172e-14,
+      "cacao_mean_Kret": 0.7663,
+      "coffee_mean_Kret": 0.7086,
+      "paired_diff_mean_Kret_pp": 5.774,
+      "p_wilcoxon_mean_Kret": 1.3251279594055915e-13
+    },
+    {
+      "nominal_area_frac": 0.2,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.8733,
+      "coffee_mean_hit_prob": 0.7466,
+      "paired_diff_hit_prob_mean": 0.1267,
+      "p_wilcoxon_hit_prob": 2.631307094456188e-15,
+      "cacao_mean_Kret": 0.6505,
+      "coffee_mean_Kret": 0.5629,
+      "paired_diff_mean_Kret_pp": 8.755,
+      "p_wilcoxon_mean_Kret": 9.855825848699868e-15
+    },
+    {
+      "nominal_area_frac": 0.35,
+      "n_pairs": 82,
+      "cacao_mean_hit_prob": 0.9953,
+      "coffee_mean_hit_prob": 0.8896,
+      "paired_diff_hit_prob_mean": 0.1057,
+      "p_wilcoxon_hit_prob": 3.8760784107147684e-14,
+      "cacao_mean_Kret": 0.5647,
+      "coffee_mean_Kret": 0.4477,
+      "paired_diff_mean_Kret_pp": 11.697,
+      "p_wilcoxon_mean_Kret": 3.801702090688674e-15
+    }
+  ],
+  "same_basis_nested_groupkfold_cv": {
+    "N1_SplineBase_GeomOnly": {
+      "oof_r2": 0.401074,
+      "oof_rmse": 0.234172
+    },
+    "N2_SplineBase_Plus_BackboneHit": {
+      "oof_r2": 0.481277,
+      "oof_rmse": 0.21793
+    },
+    "N3_SplineBase_Plus_Hit_Species_Bypass": {
+      "oof_r2": 0.503184,
+      "oof_rmse": 0.213279
+    }
+  }
+}

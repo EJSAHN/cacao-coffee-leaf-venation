@@ -1,0 +1,5 @@
+script,purpose,key,seed_uint32
+v4_04_stats_claims_and_xlsx.py,de_5fold_cv,SCA6_2024|0,3748596227
+v4_04_stats_claims_and_xlsx.py,de_cv_perm,SCA6_2024|0,4017141004
+v4_04_stats_claims_and_xlsx.py,mc_pair_boot5000,pre_hit_backbone_spared,3678941549
+v4_04_stats_claims_and_xlsx.py,mc_pair_boot5000,post_hit_backbone_breached,840038373

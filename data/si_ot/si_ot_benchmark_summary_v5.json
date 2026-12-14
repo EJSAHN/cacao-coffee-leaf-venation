@@ -1,0 +1,25 @@
+{
+  "placement": "Supplementary Information (implementation-scoped coarse-lattice benchmark)",
+  "historical_generator_script": "historical_ot/v2_04_spatial_DE_and_converged_ot.py",
+  "lattice_geometry": "Perturbed hexagonal-grid Delaunay mesh inside real leaf outlines (rasterized at 4 px/mm, n_grid_pts=1100)",
+  "active_vertex_lower_bound_from_csv": [
+    1252,
+    1275
+  ],
+  "seeds_present_in_csv": [
+    42,
+    137
+  ],
+  "volume_cost_exponent_gamma_cost": 0.5,
+  "fixed_update_exponent_alpha_upd": 0.6667,
+  "primary_sweep_runs": 150,
+  "primary_converged_runs": 123,
+  "convergence_pct": 82.0,
+  "seed137_check_runs": 30,
+  "post_damping_budget_max_err": 2.6341601187066085e-16,
+  "out_of_Kret_range_matched_fixed25_cut_n": 27,
+  "out_of_Kret_range_matched_fixed25_cut": "27/30",
+  "self_roundtrip_5pct_noise_MAE": 0.0877,
+  "seed137_to_seed42_transfer_MAE": 0.1995,
+  "seed137_to_seed42_transfer_rho": 0.712
+}

@@ -1,0 +1,575 @@
+{
+  "n_lettered_panels_across_7_figs": 29,
+  "n_audit_series_records": 42,
+  "total_clipped_points_across_all_panels": 0,
+  "total_nan_dropped_across_all_panels": 0,
+  "print_width_inches": 6.75,
+  "panels": {
+    "Fig1_specimens_visual_plate": {
+      "n_total": 9,
+      "n_finite": 9,
+      "n_nan_dropped": 0,
+      "n_clipped": 0
+    },
+    "Fig2_a": {
+      "n_total": 27,
+      "n_finite": 27,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.0,
+        560.0
+      ],
+      "ylim": [
+        0.0,
+        780.0
+      ]
+    },
+    "Fig2_b": {
+      "n_total": 63,
+      "n_finite": 63,
+      "n_nan_dropped": 0,
+      "n_clipped": 0
+    },
+    "Fig2_c_lo": {
+      "n_total": 10,
+      "n_finite": 10,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -12.436,
+        35.839
+      ],
+      "ylim": [
+        -0.6,
+        9.6
+      ]
+    },
+    "Fig2_c_hi": {
+      "n_total": 10,
+      "n_finite": 10,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -12.436,
+        35.839
+      ],
+      "ylim": [
+        -0.6,
+        9.6
+      ]
+    },
+    "Fig2_d_dens": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        3.55
+      ],
+      "ylim": [
+        0.0,
+        1121.152
+      ]
+    },
+    "Fig2_d_acv": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        3.55
+      ],
+      "ylim": [
+        0.0,
+        2.3051
+      ]
+    },
+    "Fig3_a_clr": {
+      "n_total": 58,
+      "n_finite": 58,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        2.25839,
+        4.17905
+      ],
+      "ylim": [
+        0.44897,
+        5.17509
+      ]
+    },
+    "Fig3_a_fr": {
+      "n_total": 58,
+      "n_finite": 58,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        2.25839,
+        4.17905
+      ],
+      "ylim": [
+        0.44897,
+        5.17509
+      ]
+    },
+    "Fig3_b_D": {
+      "n_total": 6,
+      "n_finite": 6,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        5.55
+      ],
+      "ylim": [
+        0.0,
+        2.98417
+      ]
+    },
+    "Fig3_b_E25": {
+      "n_total": 6,
+      "n_finite": 6,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        5.55
+      ],
+      "ylim": [
+        0.0,
+        2.98417
+      ]
+    },
+    "Fig3_c": {
+      "n_total": 90,
+      "n_finite": 90,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        2.55
+      ],
+      "ylim": [
+        -18.605,
+        113.75616
+      ]
+    },
+    "Fig3_d_auc5": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.25
+      ],
+      "ylim": [
+        0.0,
+        1.48
+      ]
+    },
+    "Fig3_d_lodo": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.25
+      ],
+      "ylim": [
+        0.0,
+        1.48
+      ]
+    },
+    "Fig3_d_rec25": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.25
+      ],
+      "ylim": [
+        0.0,
+        1.48
+      ]
+    },
+    "Fig3_d_D1_overlay": {
+      "n_total": 2,
+      "n_finite": 2,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.25
+      ],
+      "ylim": [
+        0.0,
+        1.48
+      ]
+    },
+    "Fig4_a": {
+      "n_total": 224,
+      "n_finite": 224,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        2.55
+      ],
+      "ylim": [
+        -9.13016,
+        -6.15316
+      ]
+    },
+    "Fig4_b_lo": {
+      "n_total": 5,
+      "n_finite": 5,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -1.35655,
+        5.32907
+      ],
+      "ylim": [
+        -0.6,
+        4.6
+      ]
+    },
+    "Fig4_b_hi": {
+      "n_total": 5,
+      "n_finite": 5,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -1.35655,
+        5.32907
+      ],
+      "ylim": [
+        -0.6,
+        4.6
+      ]
+    },
+    "Fig4_c": {
+      "n_total": 332,
+      "n_finite": 332,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        22.0,
+        88.0
+      ],
+      "ylim": [
+        0.0,
+        1.03
+      ]
+    },
+    "Fig4_d_cac": {
+      "n_total": 8,
+      "n_finite": 8,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        7.55
+      ],
+      "ylim": [
+        0.0,
+        1.05
+      ]
+    },
+    "Fig4_d_cof": {
+      "n_total": 8,
+      "n_finite": 8,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        7.55
+      ],
+      "ylim": [
+        0.0,
+        1.05
+      ]
+    },
+    "Fig5_a": {
+      "n_total": 42,
+      "n_finite": 42,
+      "n_nan_dropped": 0,
+      "n_clipped": 0
+    },
+    "Fig5_b_cac": {
+      "n_total": 7,
+      "n_finite": 7,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.42,
+        42.0
+      ],
+      "ylim": [
+        -2.0,
+        108.0
+      ]
+    },
+    "Fig5_b_cof": {
+      "n_total": 7,
+      "n_finite": 7,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.42,
+        42.0
+      ],
+      "ylim": [
+        -2.0,
+        108.0
+      ]
+    },
+    "Fig5_c_exact_plotted": {
+      "n_total": 2461,
+      "n_finite": 2461,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.045,
+        16.5
+      ],
+      "ylim": [
+        0.0,
+        1.05
+      ],
+      "binned_obs_represented": 20663,
+      "total_lesions": 20664
+    },
+    "Fig5_d_kret": {
+      "n_total": 7,
+      "n_finite": 7,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.4,
+        44.0
+      ],
+      "ylim": [
+        -6.0,
+        17.144
+      ]
+    },
+    "Fig5_d_kspec": {
+      "n_total": 7,
+      "n_finite": 7,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.4,
+        44.0
+      ],
+      "ylim": [
+        0.4824,
+        1.2786
+      ]
+    },
+    "Fig6_a": {
+      "n_total": 16,
+      "n_finite": 16,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.32,
+        1.07
+      ],
+      "ylim": [
+        -0.05,
+        1.44
+      ]
+    },
+    "Fig6_b_lo": {
+      "n_total": 9,
+      "n_finite": 9,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.0,
+        1.18
+      ],
+      "ylim": [
+        -0.6,
+        8.6
+      ]
+    },
+    "Fig6_b_hi": {
+      "n_total": 9,
+      "n_finite": 9,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.0,
+        1.18
+      ],
+      "ylim": [
+        -0.6,
+        8.6
+      ]
+    },
+    "Fig6_c_ew": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        3.55
+      ],
+      "ylim": [
+        -5.0,
+        30.3886
+      ]
+    },
+    "Fig6_c_lw": {
+      "n_total": 4,
+      "n_finite": 4,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        3.55
+      ],
+      "ylim": [
+        -5.0,
+        30.3886
+      ]
+    },
+    "Fig6_d": {
+      "n_total": 30,
+      "n_finite": 30,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -3.0,
+        105.0
+      ],
+      "ylim": [
+        -3.0,
+        84.0
+      ]
+    },
+    "Fig6_e": {
+      "n_total": 15,
+      "n_finite": 15,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.55
+      ],
+      "ylim": [
+        -0.08,
+        1.3
+      ]
+    },
+    "Fig6_f": {
+      "n_total": 15,
+      "n_finite": 15,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        4.55
+      ],
+      "ylim": [
+        -0.18,
+        1.34
+      ]
+    },
+    "Fig7_a": {
+      "n_total": 22,
+      "n_finite": 22,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        7e-05,
+        1.2
+      ],
+      "ylim": [
+        -0.04,
+        1.08
+      ]
+    },
+    "Fig7_b": {
+      "n_total": 60,
+      "n_finite": 60,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -2.84848,
+        -0.9928
+      ],
+      "ylim": [
+        -2.84848,
+        -0.9928
+      ]
+    },
+    "Fig7_c_ew_lo": {
+      "n_total": 9,
+      "n_finite": 9,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.94,
+        1.36
+      ],
+      "ylim": [
+        -0.65,
+        8.65
+      ]
+    },
+    "Fig7_c_lw_hi": {
+      "n_total": 9,
+      "n_finite": 9,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        0.94,
+        1.36
+      ],
+      "ylim": [
+        -0.65,
+        8.65
+      ]
+    },
+    "Fig7_d_ew_hi": {
+      "n_total": 6,
+      "n_finite": 6,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        5.55
+      ],
+      "ylim": [
+        0.85,
+        1.92
+      ]
+    },
+    "Fig7_d_lw_hi": {
+      "n_total": 6,
+      "n_finite": 6,
+      "n_nan_dropped": 0,
+      "n_clipped": 0,
+      "xlim": [
+        -0.55,
+        5.55
+      ],
+      "ylim": [
+        0.85,
+        1.92
+      ]
+    }
+  }
+}

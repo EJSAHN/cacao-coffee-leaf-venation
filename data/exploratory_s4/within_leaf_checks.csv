@@ -1,0 +1,7 @@
+species,base,tip,n,smaller_base_area,lower_base_outlets_ret,lower_base_both_ret,larger_extra_at_base,median_extra_gap_pp,min_extra_gap_pp
+Coffea_arabica,0.05,0.05,82,44,81,82,82,62.735922741004,38.067371679131
+Theobroma_cacao,0.05,0.05,82,35,82,82,82,51.951190068015,13.123558469033
+Coffea_arabica,0.2,0.2,82,32,81,82,82,59.143446421596,51.632510351692
+Theobroma_cacao,0.2,0.2,82,22,81,82,82,52.380163687289,18.605393893256
+Coffea_arabica,0.05,0.2,82,82,4,82,82,63.787904994159,37.198765117192
+Theobroma_cacao,0.05,0.2,82,82,73,82,82,52.024038965426,12.668170346169

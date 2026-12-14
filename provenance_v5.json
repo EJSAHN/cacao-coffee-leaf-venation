@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-11T20:20:46.485746+00:00",
+  "version": "revision_v5",
+  "config_v5_sha256": "4e2a4c9587dc3523c4b4e935136f8b37140e19c6cfd1fa093be6648d7b5ead8c",
+  "input_manifest_v5_sha256": "33eeb66690ed8e07a1a83140331943880f5cf76f6fb908ac19a658ef2e174901",
+  "v4_preserved_config_sha256": "0ab378b7c3cb6afeb56bbb88c7a05ee578bfa6853ee26b3e12eb8533fda21192",
+  "v4_preserved_provenance_sha256": "ef5de2b49b061e1f8f6cd3bb6997ba67aa3a75cf7c237e73845dc74722824e8e",
+  "counts": {
+    "v4_manifest_entries_carried": 1550,
+    "v5_frozen_table_entries_added": 45,
+    "total_manifest_entries": 1595,
+    "crossref_receipts_count": 45
+  },
+  "hashseed_determinism": {
+    "hashseed_1": "739513136,8460557,2090959351,2677915316,208761197",
+    "hashseed_999": "739513136,8460557,2090959351,2677915316,208761197",
+    "identical": true
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "n_leaves": 60,
+  "n_grid_rows": 900,
+  "all_monotonic_verified": true,
+  "max_fd_rel_err_1e5": 4.193035022036693e-05,
+  "median_fd_rel_err_1e5": 9.800633967260186e-06,
+  "max_fd_rel_err_1e4": 0.00010281275241826454,
+  "max_endpoint_0_rel_err": 0.0,
+  "max_power_rel_residual_over_K0": 8.89220455419926e-11,
+  "max_bisect_rel_err_half": 8.522642124272605e-12,
+  "species_distributions": {
+    "Coffea_arabica": {
+      "n_leaves": 30,
+      "phi_10_median": 0.930956,
+      "phi_10_iqr": [
+        0.897989,
+        0.934459
+      ],
+      "phi_half_median": 0.992021,
+      "phi_half_iqr": [
+        0.987672,
+        0.992537
+      ],
+      "phi_90_median": 0.999128,
+      "phi_90_iqr": [
+        0.998643,
+        0.999177
+      ],
+      "one_minus_phi_half_median": 0.007979,
+      "one_minus_phi_half_iqr": [
+        0.007463,
+        0.012328
+      ],
+      "curve_width_phi90_minus_phi10_median": 0.068161,
+      "curve_width_iqr": [
+        0.064711,
+        0.100654
+      ],
+      "precut_bypass_to_cut_ratio_median": 0.008017,
+      "distal_sink_flux_rel_base_phi1_median": 0.10912,
+      "distal_source_connected_frac_phi1_median": 1.0
+    },
+    "Theobroma_cacao": {
+      "n_leaves": 30,
+      "phi_10_median": 0.850109,
+      "phi_10_iqr": [
+        0.833135,
+        0.868912
+      ],
+      "phi_half_median": 0.980918,
+      "phi_half_iqr": [
+        0.978454,
+        0.983747
+      ],
+      "phi_90_median": 0.997906,
+      "phi_90_iqr": [
+        0.997588,
+        0.998186
+      ],
+      "one_minus_phi_half_median": 0.019082,
+      "one_minus_phi_half_iqr": [
+        0.016253,
+        0.021546
+      ],
+      "curve_width_phi90_minus_phi10_median": 0.147766,
+      "curve_width_iqr": [
+        0.129257,
+        0.164468
+      ],
+      "precut_bypass_to_cut_ratio_median": 0.022374,
+      "distal_sink_flux_rel_base_phi1_median": 0.24634,
+      "distal_source_connected_frac_phi1_median": 1.0
+    }
+  },
+  "paired_30_cacao_minus_coffee": {
+    "phi_half_median_diff": -0.008814,
+    "phi_half_p_wilcoxon": 3.855675458908081e-07,
+    "one_minus_phi_half_median_ratio_cacao_over_coffee": 2.1894,
+    "curve_width_median_diff": 0.064223,
+    "curve_width_p_wilcoxon": 1.4193356037139893e-06
+  },
+  "precut_leaf_heldout_5fold_cv": {
+    "log10_one_minus_phi_half": {
+      "P0_Geometry_And_Loops": {
+        "n_leaves": 60,
+        "n_features": 4,
+        "oof_r2": 0.10549,
+        "oof_r2_fixed_oof_boot_ci95": [
+          -0.09034,
+          0.24474
+        ],
+        "oof_rmse": 0.22604,
+        "oof_spearman_rho": 0.39828
+      },
+      "P1_PreCut_BypassToCutRatio_Only": {
+        "n_leaves": 60,
+        "n_features": 1,
+        "oof_r2": 0.12483,
+        "oof_r2_fixed_oof_boot_ci95": [
+          -0.16101,
+          0.29604
+        ],
+        "oof_rmse": 0.22359,
+        "oof_spearman_rho": 0.39644,
+        "delta_r2_vs_P0": 0.01934,
+        "delta_r2_vs_P0_fixed_oof_ci95": [
+          -0.26373,
+          0.26507
+        ]
+      },
+      "P2_PreCut_CutPlane_And_Energy": {
+        "n_leaves": 60,
+        "n_features": 5,
+        "oof_r2": 0.77136,
+        "oof_r2_fixed_oof_boot_ci95": [
+          0.65386,
+          0.87086
+        ],
+        "oof_rmse": 0.11428,
+        "oof_spearman_rho": 0.90175,
+        "delta_r2_vs_P0": 0.66588,
+        "delta_r2_vs_P0_fixed_oof_ci95": [
+          0.53568,
+          0.85511
+        ]
+      }
+    },
+    "phi_half": {
+      "P0_Geometry_And_Loops": {
+        "n_leaves": 60,
+        "n_features": 4,
+        "oof_r2": 0.04472,
+        "oof_r2_fixed_oof_boot_ci95": [
+          -0.1741,
+          0.19139
+        ],
+        "oof_rmse": 0.00983,
+        "oof_spearman_rho": 0.40556
+      },
+      "P1_PreCut_BypassToCutRatio_Only": {
+        "n_leaves": 60,
+        "n_features": 1,
+        "oof_r2": 0.11886,
+        "oof_r2_fixed_oof_boot_ci95": [
+          -0.19327,
+          0.26277
+        ],
+        "oof_rmse": 0.00944,
+        "oof_spearman_rho": 0.41723,
+        "delta_r2_vs_P0": 0.07414,
+        "delta_r2_vs_P0_fixed_oof_ci95": [
+          -0.21959,
+          0.29501
+        ]
+      },
+      "P2_PreCut_CutPlane_And_Energy": {
+        "n_leaves": 60,
+        "n_features": 5,
+        "oof_r2": 0.5324,
+        "oof_r2_fixed_oof_boot_ci95": [
+          0.35867,
+          0.87742
+        ],
+        "oof_rmse": 0.00688,
+        "oof_spearman_rho": 0.9022,
+        "delta_r2_vs_P0": 0.48768,
+        "delta_r2_vs_P0_fixed_oof_ci95": [
+          0.32727,
+          0.9631
+        ]
+      }
+    }
+  }
+}

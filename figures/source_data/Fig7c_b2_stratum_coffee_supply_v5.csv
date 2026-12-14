@@ -1,0 +1,10 @@
+label,intervention,budget_mode,ew_med,ew_lo,ew_hi,lw_med,lw_lo,lw_hi
+Backbone only (no reinv.),Backbone_Only,NoReinvest,0.98705,0.98181,0.99097,0.98939,0.98318,0.99011
+Backbone only (iso-all),Backbone_Only,IsoVol_UniformAll,1.05092,1.03254,1.07592,1.05805,1.03943,1.0837
+Backbone → non-BB (iso),Backbone_Only,IsoVol_FreedToNonBB,1.06588,1.04263,1.09985,1.0744,1.05304,1.0977
+Top-decile only (no reinv.),TopDecile_Only,NoReinvest,1.06791,1.04473,1.08515,1.06225,1.03661,1.0833
+Top-decile only (iso-all),TopDecile_Only,IsoVol_UniformAll,1.05618,1.03855,1.07345,1.0621,1.03676,1.08555
+Rem. 90% only (iso-all),Remaining90_Only,IsoVol_UniformAll,1.06086,1.03838,1.07272,1.06787,1.04852,1.08206
+Rem. 90% only (no reinv.),Remaining90_Only,NoReinvest,1.13765,1.08887,1.18793,1.1521,1.1193,1.20493
+Non-backbone (iso-all),NonBackbone_Only,IsoVol_UniformAll,1.12382,1.08903,1.16457,1.12337,1.10553,1.19591
+Full donor profile (iso),Full_Donor,IsoVol,1.16302,1.13296,1.23043,1.1742,1.14415,1.27431

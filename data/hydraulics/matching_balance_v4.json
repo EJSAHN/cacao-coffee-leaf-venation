@@ -1,0 +1,19 @@
+{
+  "gate_m1": {
+    "gate": "M1_HUNGARIAN_BRUTE_FORCE",
+    "card": 4,
+    "sum_log_diff": 0.03882738,
+    "err": 2.7755575615628914e-16,
+    "status": "EXECUTED_PASS"
+  },
+  "overlap_pool_total": 332,
+  "overlap_pool_cacao": 186,
+  "overlap_pool_coffee": 146,
+  "match_5pct_n_pairs": 82,
+  "match_5pct_median_ratio_mismatch_pct": 0.2634,
+  "match_5pct_max_ratio_mismatch_pct": 4.9411,
+  "match_15pct_n_pairs": 97,
+  "match_15pct_median_ratio_mismatch_pct": 4.8428,
+  "match_15pct_max_ratio_mismatch_pct": 14.996,
+  "common_g_ox_per_mm2_anchor": 4.204365896125798e-07
+}

@@ -1,0 +1,20 @@
+{
+  "figure": "FigS1_Exploratory_Retention_And_Position_V5_2.png",
+  "n_panels": 2,
+  "clipped_points": 0,
+  "nan_points": 0,
+  "p068_cacao_K_over_K0_pct": 49.51,
+  "p068_coffee_K_over_K0_pct": 51.98,
+  "p068_cacao_distal_pct": 0.0,
+  "p068_coffee_distal_pct": 17.57,
+  "bar_higher_ret_of_82": [
+    81,
+    80,
+    81
+  ],
+  "bar_overtake_of_52": [
+    23,
+    7,
+    1
+  ]
+}

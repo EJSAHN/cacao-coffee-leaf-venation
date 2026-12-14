@@ -1,0 +1,19 @@
+{
+  "n_leaves": 706,
+  "n_leaves_with_parallel_edges": 702,
+  "total_parallel_edges": 89622,
+  "median_parallel_edge_frac_pct": 0.3301,
+  "max_parallel_edge_frac_pct": 1.7123,
+  "vol_rel_diff_pct_median": -0.0449,
+  "vol_rel_diff_pct_p95_abs": 0.1283,
+  "vol_rel_diff_pct_max_abs": 0.6884,
+  "K4_intact_rel_diff_pct_max_abs": 0.0,
+  "K3_intact_rel_diff_pct_median_abs": 0.0071,
+  "K3_intact_rel_diff_pct_max_abs": 0.8842,
+  "Kret4_diff_pp_median_abs": 0.0,
+  "Kret4_diff_pp_max_abs": 0.0,
+  "Kret3_diff_pp_median_abs": 0.001625,
+  "Kret3_diff_pp_max_abs": 0.292054,
+  "n_leaves_cut_r_changed": 0,
+  "max_abs_cut_r_diff_mm": 0.0
+}

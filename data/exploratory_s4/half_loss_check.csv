@@ -1,0 +1,4 @@
+prediction,OOF_R2
+oof_log10_one_minus_phi_half_P0_Geometry_And_Loops,0.10548776729298
+oof_log10_one_minus_phi_half_P1_PreCut_BypassToCutRatio_Only,0.124829415299
+oof_log10_one_minus_phi_half_P2_PreCut_CutPlane_And_Energy,0.77136448936166

@@ -1,0 +1,4 @@
+script,purpose,key,seed_uint32
+v5_03_near_severing_and_stratum_controls.py,b1_phi_half_5fold_cv,60leaves,1620562549
+v5_03_near_severing_and_stratum_controls.py,b1_cv_boot,5000,1484126825
+v5_03_near_severing_and_stratum_controls.py,b2_coffee_leaf_boot,5000,420789471

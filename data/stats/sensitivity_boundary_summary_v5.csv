@@ -1,0 +1,13 @@
+sensitivity_axis,scope,cacao_median,coffee_median,cacao_minus_coffee_beta_pp,ci95_lo_pp,ci95_hi_pp,p_hc3,p_pristine,p_deff_m10_rho02,direction
+"Canonical (eta_nom=0.50, r^4, Voronoi, s=0.33, local_caliber)",All 332 overlap,0.6629,0.4604,20.03,17.67,22.4,1.1779673073232262e-45,4.778983760039711e-47,1.3269061555854039e-20,Cacao > Coffee
+Low outside-xylem (eta_nom=0.05),All 332 overlap,0.8529,0.5713,28.2,26.14,30.26,3.9163989093456715e-85,1.4217467532595164e-82,2.3709623641365874e-43,Cacao > Coffee
+High outside-xylem (eta_nom=2.00),All 332 overlap,0.6157,0.4651,15.83,13.16,18.5,1.360885212837299e-26,2.39526848619503e-28,1.649633972656076e-11,Cacao > Coffee
+Conductance exponent p=3 (r^3 multigraph),All 332 overlap,0.8008,0.5771,21.55,19.45,23.64,8.252813963124686e-60,4.8000993788412426e-60,3.7301889977874373e-28,Cacao > Coffee
+Edge-length demand weights,All 332 overlap,0.6575,0.4577,19.86,17.4,22.31,1.3780433268285138e-42,2.769963726656504e-43,4.670025822185623e-19,Cacao > Coffee
+Common absolute g_ox per mm^2,All 332 overlap,0.6815,0.4573,21.53,18.85,24.2,2.369794926886652e-42,2.304945595728882e-41,6.118862870649972e-19,Cacao > Coffee
+Fixed 2.5% backbone-length cut radius,All 332 overlap,0.6258,0.4357,19.66,17.48,21.84,6.455679777520743e-50,2.1740878585649817e-52,8.349765939792224e-23,Cacao > Coffee
+Cut position s=0.20 (proximal),All 332 overlap,0.4461,0.254,20.27,17.47,23.07,3.977922351355374e-36,8.542298581717722e-37,6.623761999611052e-16,Cacao > Coffee
+Cut position s=0.50 (mid-blade),All 332 overlap,0.8749,0.72,15.98,14.43,17.53,8.138119341799621e-60,2.8135592978913664e-61,3.701190049371907e-28,Cacao > Coffee
+Cut position s=0.67 (distal),All 332 overlap,0.9722,0.8937,7.74,6.86,8.63,6.146851213327902e-48,1.0133321473524116e-47,8.943763410318277e-22,Cacao > Coffee
+Reversal boundary: 10% basal-lamina lesion (82 tight pairs),Matched <=5% (n=82 pairs),0.3822,0.8763,-46.969,-48.865,-44.364,1.1786400185695658e-10,,,Coffee > Cacao (REVERSAL)
+Worst-case optical perturbation (thresh_minus_15pct),36-leaf audit subset,0.6656,0.5149,15.069,-9.436,21.573,,,,Cacao > Coffee
